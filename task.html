@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="task.js" defer></script>
+</head>
+<body>
+
+    <h1>STUDENT FORM</h1>
+
+    <div class="form-container">
+
+        <form id="studentForm">
+
+            <table>
+                <tr>
+                    <th><label for="name">Name</label></th>
+                    <td>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th><label for="age">Age</label></th>
+                    <td>
+                        <input type="number" id="age" placeholder="Enter your age" min="1" max="120" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>Gender</th>
+                    <td>
+                        <label>
+                            <input type="radio" name="gender" value="Male" required>
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Female">
+                            Female
+                        </label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th><label for="course">Course</label></th>
+                    <td>
+                        <select id="course" required>
+                            <option value="">Select Course</option>
+                            <option value="Java">Java</option>
+                            <option value="Python">Python</option>
+                            <option value="JavaScript">JavaScript</option>
+                            <option value="HTML & CSS">HTML & CSS</option>
+                            <option value="SQL">SQL</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th><label for="email">E-mail</label></th>
+                    <td>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <button type="submit" id="saveBtn">Save</button>
+                    </td>
+                </tr>
+            </table>
+
+        </form>
+
+    </div>
+
+    <div class="table-container">
+
+        <table id="studentTable">
+
+            <thead>
+                <tr>
+                    <th>NAME</th>
+                    <th>AGE</th>
+                    <th>COURSE</th>
+                    <th>GENDER</th>
+                    <th>EMAIL</th>
+                    <th>ACTION</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+                <!-- Student details will appear here -->
+            </tbody>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
